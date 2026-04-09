@@ -1,0 +1,64 @@
+.s4{
+    height: 100vh;
+    width: 100%;
+    
+    
+
+}
+.s4 header{
+    height: 3vh;
+    width: 98%;
+    border-bottom: 1px solid black;
+    margin: auto;
+    margin-top: 5px;
+    margin-bottom: 10px;
+   
+}
+.s4 header h3{
+    font-size: 10px;
+    font-weight: 400;
+}
+.img-container{
+    height: 97vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 10px 10px;
+}
+.img-box{
+    height: 100%;
+    width: 32%;
+    position: relative;
+
+}
+.img-box img{
+    width: 100%;
+}
+.img-btn{
+    width: 65%;
+    height: 8%;
+    position: absolute;
+    background-color: #dcc0b4;
+    transform: translate(-50%,-50%);
+    top: 55%;
+    left: 50%;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    cursor: pointer;
+}
+.img-btn a{
+    text-decoration: none;
+    color: black;
+    font-size: 12px;
+}
+.img-btn span{
+    font-family:  Helvetica;
+    font-weight: 600;
+    font-size: 10px;
+}
+#bullet{
+    font-size: 7px;
+}

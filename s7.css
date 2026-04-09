@@ -1,0 +1,64 @@
+.s7{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    cursor: pointer;
+    position: relative;
+   
+    color: white;
+    
+}
+.s7-left{
+    height: 100%;
+    width: 45%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+
+}
+.s7-right{
+    height: 100%;
+    width: 45%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+    
+}
+.img-container{
+    height: 80%;
+    width: 100%;
+    
+    
+}
+.img-container img{
+    width: 80%;
+    object-fit: cover;
+}
+.img-description{
+    
+    height: 10%;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: column;
+}
+.img-description p{
+    font-size: 11px;
+    font-family: Helvetica;
+}
+.ball{
+    height: 18%;
+    width: 9%;
+    background-color: #F0EAD6;
+    border-radius: 50%;
+    position: fixed;
+    opacity: 0;
+    scale: 0;
+}
+
